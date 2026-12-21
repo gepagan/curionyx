@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sound | Curionyx</title>
+  <meta name="description" content="Original atmospheric soundscapes composed for late reading, quiet focus, and nocturnal study in the Curionyx sound room.">
+  <link rel="canonical" href="https://curionyx.com/sound/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Curionyx">
+  <meta property="og:title" content="Sound | Curionyx">
+  <meta property="og:description" content="Original atmospheric soundscapes composed for late reading, quiet focus, and nocturnal study.">
+  <meta property="og:url" content="https://curionyx.com/sound/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Sound | Curionyx">
+  <meta name="twitter:description" content="Original atmospheric soundscapes composed for late reading and nocturnal study.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="wordmark" href="../index.html">Curionyx</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav aria-label="Primary">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="../index.html">Threshold</a></li>
+          <li><a href="../essays/index.html">Essays</a></li>
+          <li><a href="index.html" aria-current="page">Sound</a></li>
+          <li><a href="../archive/index.html">Archive</a></li>
+          <li><a href="../offerings/index.html">Offerings</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="room-masthead">
+      <div class="container">
+        <h1>Sound</h1>
+        <p>Original atmospheric soundscapes arranged for nocturnal reading, journaling, and unhurried thought.</p>
+      </div>
+    </section>
+
+    <section class="section-band" aria-labelledby="listening-desk-heading">
+      <div class="container">
+        <div class="player-shell" data-reveal>
+          <div class="player-now">
+            <h2 id="player-title">Nocturne for an Open Window</h2>
+            <span id="player-mood" class="player-track-mood">Quiet rain, low felt piano, slow breath</span>
+          </div>
+
+          <audio id="curionyx-audio" preload="metadata"></audio>
+
+          <div class="player-controls">
+            <button id="btn-prev" class="player-btn" type="button" aria-label="Previous track">Previous</button>
+            <button id="btn-play" class="btn-primary" type="button" aria-label="Play track">Play</button>
+            <button id="btn-next" class="player-btn" type="button" aria-label="Next track">Next</button>
+
+            <div class="player-volume-group">
+              <button id="btn-mute" class="player-btn" type="button">Mute</button>
+              <label class="player-volume-label" for="player-volume">Level</label>
+              <input id="player-volume" class="player-range player-volume" type="range" min="0" max="1" step="0.05" value="0.85" aria-label="Volume level">
+            </div>
+          </div>
+
+          <div class="player-timeline">
+            <span id="time-current" class="player-time">00:00</span>
+            <input id="player-seek" class="player-range" type="range" min="0" max="100" step="0.1" value="0" aria-label="Seek track position">
+            <span id="time-total" class="player-time player-time-total">04:18</span>
+          </div>
+
+          <p id="player-status" class="player-status" aria-live="polite"></p>
+
+          <h2 id="listening-desk-heading" class="skip-link">Track list</h2>
+          <ol id="track-list" class="track-list" aria-label="Atmospheric soundscapes"></ol>
+        </div>
+
+        <aside class="audio-note" aria-label="Local audio library instructions" data-reveal>
+          <p>To play your own compositions here, drop your local <code>.mp3</code> files into <code>curionyx-site/audio/</code> using the filenames listed in <code>assets/js/player.js</code> (for example, <code>nocturne-for-an-open-window.mp3</code>).</p>
+          <p>You can add new tracks, edit mood descriptions, or point to custom filenames directly inside the <code>TRACKS</code> array at the top of <code>assets/js/player.js</code>. No build step is required.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="wordmark" href="../index.html">Curionyx</a>
+        <p class="footer-colophon">Wonder, nuance, and intellectual sovereignty.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="../index.html">Threshold</a></li>
+          <li><a href="../essays/index.html">Essays</a></li>
+          <li><a href="index.html">Sound</a></li>
+          <li><a href="../archive/index.html">Archive</a></li>
+          <li><a href="../offerings/index.html">Offerings</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/player.js" defer></script>
+</body>
+</html>
